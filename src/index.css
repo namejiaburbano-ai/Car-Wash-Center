@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-head: "Syne", sans-serif;
+  --font-body: "Outfit", sans-serif;
+  --color-dark: #090e1a;
+  --color-dark2: #111827;
+  --color-navy: #0c1831;
+  --color-sky-brand: #0ea5e9;
+  --color-sky-brand-light: #38bdf8;
+  --color-aqua: #06d6a0;
+  --color-gold: #f59e0b;
+  --color-muted: #6b7a99;
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&display=swap');
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-body bg-dark text-white antialiased overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .text-stroke-sky {
+    -webkit-text-stroke: 1px #0ea5e9;
+  }
+}
